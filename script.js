@@ -365,6 +365,8 @@
   const modalClose = document.getElementById('cert-modal-close');
 
   const certPaths  = [
+    'assets/certificates/oracle.jpg',
+    'assets/certificates/linkedin.jpg',
     'assets/certificates/aws.jpg',
     'assets/certificates/ibm.jpg',
     'assets/certificates/tableau.jpg',
